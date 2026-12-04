@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Save Employee</title>
+</head>
+<body>
+
+    <h2>Employee Details Form</h2>
+
+    <form action="saveservlet" method="post">
+
+        Name:
+        <input type="text" name="name" required>
+        <br><br>
+
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender" value="Male" required> Male
+
+        <input type="radio" name="gender" value="Female"> Female
+
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        Country:
+        <select name="country" style="width: 150px;" required>
+            <option value="">Select Country</option>
+            <option value="India">India</option>
+            <option value="USA">USA</option>
+            <option value="PAK">Pakistan</option>
+            <option value="Other">Other</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="Save Employee">
+
+	
+	
+	
+    </form>
+    
+    <a href="viewServlet">View All Data</a>
+
+</body>
+</html>
